@@ -1,4 +1,7 @@
 {
+  "installCommand": "git clone https://github.com/flutter/flutter.git --depth 1 -b stable /tmp/flutter && export PATH=$PATH:/tmp/flutter/bin && cd frontend && flutter pub get",
+  "buildCommand": "export PATH=$PATH:/tmp/flutter/bin && cd frontend && flutter build web",
+  "outputDirectory": "frontend/build/web",
   "rewrites": [
     {
       "source": "/(.*)",
