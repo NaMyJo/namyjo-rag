@@ -223,24 +223,6 @@ class _ChatPageState extends State<ChatPage>
   Future<void> askQuestion() async {
     final question = controller.text.trim();
 
-    if (question.isEmpty) return;
-    setState(() {
-      messages.add(Message(text: question, isUser: true));
-
-      messages.add(
-        Message(
-          text:
-              '현재 웹 배포 버전은 UI 시연용입니다.\n'
-              '백엔드는 로컬 환경(FastAPI + Ollama)에서 동작합니다.',
-          isUser: false,
-        ),
-      );
-    });
-
-    controller.clear();
-    scrollToBottom();
-    return;
-    // ===== Front Deploy Mock START =====
     final requestCategory = category;
 
     final userMessage = Message(text: question, isUser: true);
@@ -358,7 +340,6 @@ class _ChatPageState extends State<ChatPage>
         messages[lastIndex] = Message(text: '에러 발생\n$e', isUser: false);
       });
     }
-    // ===== Front Deploy Mock end =====
   }
 
   void stopGeneration() {
