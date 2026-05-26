@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+qdrant-client
+psycopg2-binary
+requests
+sentence-transformers
+python-multipart
+python-dotenv

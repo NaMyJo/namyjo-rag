@@ -1,0 +1,22 @@
+# Env
+.env
+
+# Python
+BACKEND/.venv/
+BACKEND/__pycache__/
+BACKEND/qdrant_db/
+*.pyc
+
+# Flutter
+FRONTEND/build/
+FRONTEND/.dart_tool/
+FRONTEND/.idea/
+FRONTEND/.flutter-plugins
+FRONTEND/.flutter-plugins-dependencies
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local launcher
+start-rag.bat
