@@ -1,4 +1,4 @@
-# NaMyJo RAG
+<img width="816" height="123" alt="image" src="https://github.com/user-attachments/assets/549e1451-e7f5-4b94-9546-b03fb9cd0058" /># NaMyJo RAG
 
 ### 개인 문서 기반 맞춤형 AI 질의응답 서비스
 
@@ -27,10 +27,10 @@ NaMyJo RAG는 **개인 문서를 기반으로 질문에 답변하는 맞춤형 A
 
 ## 🔗 프로젝트 링크
 
-### GitHub
+### Notion
 
 ```
-https://github.com/NaMyJo/namyjo-rag
+https://bit.ly/namyjo-rag-notion 
 ```
 
 ### Demo (Vercel)
