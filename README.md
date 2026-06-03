@@ -1,4 +1,4 @@
-<img width="816" height="123" alt="image" src="https://github.com/user-attachments/assets/549e1451-e7f5-4b94-9546-b03fb9cd0058" /># NaMyJo RAG
+# NaMyJo RAG
 
 ### 개인 문서 기반 맞춤형 AI 질의응답 서비스
 
